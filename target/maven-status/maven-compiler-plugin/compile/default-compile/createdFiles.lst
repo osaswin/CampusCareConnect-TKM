@@ -1,0 +1,11 @@
+com/campus/health/model/Teacher.class
+com/campus/health/model/User.class
+com/campus/health/service/AuthService.class
+com/campus/health/model/Student.class
+com/campus/health/model/Doctor.class
+com/campus/health/model/HealthRecord.class
+com/campus/health/model/Chatbot.class
+com/campus/health/dao/DatabaseManager.class
+com/campus/health/model/Appointment.class
+com/campus/health/CampusHealthApp.class
+com/campus/health/model/Admin.class

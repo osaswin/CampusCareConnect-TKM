@@ -1,0 +1,11 @@
+/home/runner/workspace/src/main/java/com/campus/health/model/Doctor.java
+/home/runner/workspace/src/main/java/com/campus/health/model/Chatbot.java
+/home/runner/workspace/src/main/java/com/campus/health/service/AuthService.java
+/home/runner/workspace/src/main/java/com/campus/health/model/User.java
+/home/runner/workspace/src/main/java/com/campus/health/model/Appointment.java
+/home/runner/workspace/src/main/java/com/campus/health/model/Admin.java
+/home/runner/workspace/src/main/java/com/campus/health/dao/DatabaseManager.java
+/home/runner/workspace/src/main/java/com/campus/health/model/Teacher.java
+/home/runner/workspace/src/main/java/com/campus/health/CampusHealthApp.java
+/home/runner/workspace/src/main/java/com/campus/health/model/Student.java
+/home/runner/workspace/src/main/java/com/campus/health/model/HealthRecord.java
